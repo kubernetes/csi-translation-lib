@@ -8,8 +8,8 @@ godebug default=go1.27
 
 require (
 	github.com/stretchr/testify v1.12.1
-	k8s.io/api v0.0.0-20261102164818-232f8158c4af
-	k8s.io/apimachinery v0.0.0-20261102164403-9b85b23ad678
+	k8s.io/api v0.0.0-20261117074830-2bd95021735b
+	k8s.io/apimachinery v0.0.0-20261205063337-a566a3a439e7
 	k8s.io/klog/v2 v2.140.0
 )
 
