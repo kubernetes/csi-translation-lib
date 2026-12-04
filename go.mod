@@ -8,8 +8,8 @@ godebug default=go1.26
 
 require (
 	github.com/stretchr/testify v1.11.1
-	k8s.io/api v0.0.0-20260808035020-82d81770c7cd
-	k8s.io/apimachinery v0.0.0-20261029184629-4a9db08e7165
+	k8s.io/api v0.0.0-20261204175046-65e0f21c6d48
+	k8s.io/apimachinery v0.0.0-20261204173747-549d6ec17c8a
 	k8s.io/klog/v2 v2.140.0
 )
 
@@ -25,8 +25,8 @@ require (
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	go.yaml.in/yaml/v2 v2.4.3 // indirect
-	golang.org/x/net v0.56.0 // indirect
-	golang.org/x/text v0.39.0 // indirect
+	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/text v0.43.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	k8s.io/kube-openapi v0.0.0-20260317180543-43fb72c5454a // indirect
